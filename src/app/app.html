@@ -1,0 +1,13 @@
+<div class="flex flex-wrap gap-4 p-8 bg-gray-100 min-h-screen">
+
+  <!-- @for répète ce bloc pour chaque item -->
+  @for (item of items; track item) {
+    <div class="bg-white border border-gray-200 rounded-lg p-6 w-50 h-50">
+      <h2 class="text-base font-bold text-gray-800 border-b pb-2 mb-2">
+        Fiche Personne
+      </h2>
+      <p class="text-sm text-gray-500">Card numéro {{ item }}</p>
+    </div>
+  }
+
+</div>
